@@ -25,14 +25,14 @@
       * Note: All other components are rendered inside of MainPage
 
 ## NoteBooks
-*Notebooks
-  *Components:
+* Notebooks
+  * Components:
     * NoteBooks Container
     * Notebooks Buttons
 
 ## Note
-*Current Note
-  *Components:
+* Current Note
+  * Components:
     * Note Container
     * Note Buttons
     * Note: Rich Text Editor
