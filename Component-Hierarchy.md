@@ -13,22 +13,25 @@
 ## NavBar
 * NavBar
   * Components:
-    * SessionButtonsContainer + SessionButtons
+    * SessionContainer + SessionButtons
     * State: session
     * Note: All other components are rendered inside of MainPage
 
+## NewUser/Session
+* NewUser/Session
+  * Components
+    * SessionContainer
+    * State: Session
+    * Note: Only if no current user
+
 ## SideNav
-*SideNav
+* SideNav
   * Components:
-      * NoteBooksButtons, Notes Buttons
-      * State: NoteBooks, Notes
+      * NotesContainer, Notes Buttons
+      * State: NoteBooks, Notes, Tags
       * Note: All other components are rendered inside of MainPage
 
-## NoteBooks
-* Notebooks
-  * Components:
-    * NoteBooks Container
-    * Notebooks Buttons
+
 
 ## Note
 * Current Note
@@ -36,3 +39,18 @@
     * Note Container
     * Note Buttons
     * Note: Rich Text Editor
+
+
+## NoteBooks
+* Notebooks
+  * Components:
+    * NoteBooks Container
+    * Notebooks Buttons
+    *Note: Modal
+
+## Tags
+* Tags
+  * Components: 
+    * Tags Conatiner 
+    * Note: Modal
+
