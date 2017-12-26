@@ -38,7 +38,8 @@
   * Components:
     * Note Container
     * Note Buttons
-    * Note: Rich Text Editor
+    
+    *Note: Rich Text Editor
 
 
 ## NoteBooks
@@ -46,11 +47,14 @@
   * Components:
     * NoteBooks Container
     * Notebooks Buttons
+
     *Note: Modal
 
 ## Tags
 * Tags
   * Components: 
     * Tags Conatiner 
-    * Note: Modal
+    * Tags Button
+
+    *Note: Modal
 
