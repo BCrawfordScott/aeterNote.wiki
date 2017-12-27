@@ -47,8 +47,8 @@
 |Column|Data-type|Details|
 |---|---|---|
 |id|integer|not null, primary key|
-|note_id|integer|not null, foreign key, unique on user_id|
-|user_id|integer|not null, foreign key, unique on note_id|
+|tag_id|integer|not null, foreign key, unique on note_id|
+|note_id|integer|not null, foreign key, unique on tag_id|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
