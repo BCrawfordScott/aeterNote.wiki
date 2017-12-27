@@ -21,7 +21,7 @@
         created: 'Wed Dec 13 2017 20:01:57 GMT-0500 (EST)',
         last_edited: 'Wed Dec 20 2017 20:01:57 GMT-0500 (EST)',
         images: ['amazingpic.png', 'coolpic.png'],
-        flag_ids: [3, 4, 18],
+        tag_ids: [3, 4, 18],
       }
       6: {
         title: "Less cool notes",
@@ -31,7 +31,7 @@
         created: 'Wed Nov 11 2017 20:01:57 GMT-0500 (EST)',
         last_edited: 'Wed Dec 20 2017 20:01:57 GMT-0500 (EST)',
         images: ['boringpic.png'],
-        flag_ids: [1, 12, 33],
+        tag_ids: [1, 12, 33],
       }
       23: {
         title: "Super Important note",
@@ -41,7 +41,7 @@
         created: 'Wed Dec 13 2017 20:01:57 GMT-0500 (EST)',
         last_edited: 'Wed Dec 20 2017 20:01:57 GMT-0500 (EST)',
         images: ['amazingpic.png', 'evenmoreamazingpic.png']
-        flag_ids: [3, 4, 18],
+        tag_ids: [3, 4, 18],
       }
     }
     notebooks: {
