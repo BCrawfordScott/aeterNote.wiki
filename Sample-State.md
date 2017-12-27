@@ -7,7 +7,9 @@
     session: {
       current_user: {
         user_email: 'coolguy99@hotmail.com',
-        id: 24
+        id: 24,
+        notebook_ids: [5, 37],
+        note_ids: [3, 6, 23]
       }
     }
     notes: {
